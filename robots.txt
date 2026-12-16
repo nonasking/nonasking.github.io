@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://nonasking.github.io/sitemap.xml
 Sitemap: https://nonasking.github.io/essays/sitemap.xml
+Sitemap: https://nonasking.github.io/shots/sitemap.xml
